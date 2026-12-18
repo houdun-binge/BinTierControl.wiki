@@ -19,7 +19,8 @@
 #### 🧭 使用指南
 
 - [管理中心使用指南](https://github.com/houdun-binge/BinTierControl/wiki/管理台使用指南)
-- [客户端使用指南](https://github.com/houdun-binge/BinTierControl/wiki/客户端使用指南)
+- [桌面客户端使用指南](https://github.com/houdun-binge/BinTierControl/wiki/客户端使用指南)
+- [Android 客户端使用指南](https://github.com/houdun-binge/BinTierControl/wiki/Android客户端使用指南)
 - [服务器节点与服务器组](https://github.com/houdun-binge/BinTierControl/wiki/服务器节点与服务器组)
 - [用户等级与配额](https://github.com/houdun-binge/BinTierControl/wiki/用户等级与配额)
 
